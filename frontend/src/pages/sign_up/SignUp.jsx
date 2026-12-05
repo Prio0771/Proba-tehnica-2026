@@ -6,7 +6,9 @@ import MailImg from "../../assets/mail.svg"
 import LockImg from "../../assets/lock.svg"
 import Button from "../../components/button"
  export default function SignUpPage(){
-    return(<div className="SignUp-container">
+    return(
+      <div className="container">
+    <div className="SignUp-container">
            <h2 className="title-wrap">Pregatit sa devii influencer IT?</h2>
            <div className="input-container">
            <InputBasic img={NameImg} alt={'person icon'} text={'Full name'} />
@@ -19,5 +21,6 @@ import Button from "../../components/button"
                <Button text={'Sign Up'}/>
            
            
+    </div>
     </div>)
  }

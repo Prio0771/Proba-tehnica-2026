@@ -1,7 +1,8 @@
 import "./Nav.css"
 import Logo from "../../assets/logo.svg"
+import { Link } from "react-router-dom";
 export default function NavBar(props){
-    const{text1,text2}=props;
+    const{logged,setLogged}=props;
     return (
         <div className="nav-container">
             <div id="Logo"> 
@@ -10,9 +11,21 @@ export default function NavBar(props){
             </div>
            
             <div>
-                  <p>Search</p>
-                  <p>{text1}</p>
-                  <p>{text2}</p>
+                <Link to="/search"><p>Search</p></Link>
+              {logged ? (
+                <>
+                <Link to="/profil"><p>profil</p></Link>
+                  <p onClick={() => setLogged(false)}>Logout</p>
+                  </>
+              )
+              :(
+                <>
+          <Link to="/login">Log In</Link>
+          <Link to="/signup">Sign Up</Link>
+        </>
+              )}
+                  
+                
             </div>
         </div>
     )

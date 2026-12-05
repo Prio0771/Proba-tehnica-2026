@@ -32,9 +32,22 @@ letter-spacing: 0%;
 
 }
 #Logo+div{
+    margin-right: 10px;
     flex:1;
     display: flex;
     justify-content: end;
     align-items: center;
     gap:10px;
+}
+#Logo+div>*{
+   font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+border: none;
+text-decoration: none;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+
 }

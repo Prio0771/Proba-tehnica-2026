@@ -1,9 +1,9 @@
 import "./button.css"
 export  default function Button(props){
-    const{text}=props;
+    const{text,onClick}=props;
     return(
        <div className="button-wrap">
-            <button className="big-button">
+            <button onClick={onClick} className="big-button">
                 <p>{text}</p>
             </button>
     </div>

@@ -54,10 +54,11 @@ body ,html{
   margin: 0;
    font-family: Montserrat;
    background-image: url("./assets/homepage\ nelogat\ Desktop.svg");
+   background-size: cover;
 }
 
 #root {
-  width: 1126px;
+
   max-width: 100%;
   margin: 0 auto;
   text-align: center;

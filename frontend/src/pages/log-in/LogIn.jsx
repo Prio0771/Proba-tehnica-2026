@@ -1,12 +1,15 @@
 import "./LogIn.css"
 import InputBasic from "../../components/input"
+import { useNavigate } from "react-router-dom";
 import MailImg from "../../assets/mail.svg"
 import LockImg from "../../assets/lock.svg"
 import Button from "../../components/button"
  export default function LogInPage(props){
    const {setLogged}=props;
+   const navigate=useNavigate();
    const log=()=>{
 setLogged(true);
+navigate("/");
    }
     return(
       <div className="container">

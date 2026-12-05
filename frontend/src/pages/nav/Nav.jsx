@@ -14,7 +14,7 @@ export default function NavBar(props){
                 <Link to="/search"><p>Search</p></Link>
               {logged ? (
                 <>
-                <Link to="/profil"><p>profil</p></Link>
+                <Link to="/profil"><p>Profil</p></Link>
                   <p onClick={() => setLogged(false)}>Logout</p>
                   </>
               )

@@ -1,5 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 :root {
-  --text: #6b6375;
+     font-family: 'Montserrat';
+  --text: #ffffff;
   --text-h: #08060d;
   --bg: #fff;
   --border: #e5e4e7;
@@ -17,7 +19,7 @@
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme: light dark;
+ 
   color: var(--text);
   background: var(--bg);
   font-synthesis: none;
@@ -32,7 +34,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
+    --text: #ffffff;
     --text-h: #f3f4f6;
     --bg: #16171d;
     --border: #2e303a;
@@ -45,13 +47,13 @@
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }
 
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
+ 
 }
 
-body {
+body ,html{
   margin: 0;
+   font-family: Montserrat;
+   background-image: url("./assets/homepage\ nelogat\ Desktop.svg");
 }
 
 #root {
@@ -95,17 +97,3 @@ p {
   margin: 0;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
-}

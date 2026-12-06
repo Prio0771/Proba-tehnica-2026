@@ -27,3 +27,8 @@ height: 50px;
     align-items: center;
 
 }
+@media (max-width:800px){
+    .button-wrap{
+        margin-top:20px;
+    }
+}

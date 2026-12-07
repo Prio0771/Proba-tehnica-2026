@@ -13,14 +13,16 @@ import { useState } from "react"
    const [password, setPassword] = useState();
    const server='http://localhost:3000'
 async function handlesSignUp(nume,parola){
-const ceva=await fetch(server+'/user-post',{
-  method:"POST",
-  body:{
+  const requestBody={
     name:nume,
     parola:parola
   }
+const ceva=await fetch(server+'/user-post',{
+  method:"POST",
+  headers:{'content-type':'application/json'},
+  body:JSON.stringify(requestBody)
 })
-console.log(nume +"  "+parola);
+console.log(nume+" "+parola);
 }
     return(
      
@@ -35,9 +37,11 @@ console.log(nume +"  "+parola);
            <InputBasic img={LockImg} alt={'lock icon'} text={'Confirm Password'} />
            </div>
              
-               <Button text={'Sign Up'} OnClick={handlesSignUp(setName,setPassword)}/>
+               <Button text={'Sign Up'} onClick={()=>{handlesSignUp(name,password)
+               
+               }}/>
            
            
     </div>
     </div>)
- }
+ }  
